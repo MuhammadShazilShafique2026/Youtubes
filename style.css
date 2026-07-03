@@ -1,0 +1,162 @@
+body{
+    background-color: black;
+}
+.time{
+    margin-top: -110px;
+    margin-left: -30px;
+}
+.topper{
+    height: 30px;
+    text-align: center;
+    margin-top: -150px;
+}
+.color{
+    margin-top: 30px;
+}
+.open{
+    margin-top: 30px;
+}
+.close{
+    margin-top: 30px;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    position:sticky;
+    top:0;
+    background:#0f0f0f;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:red;
+}
+
+header input{
+    width:45%;
+    padding:10px 15px;
+    border-radius:25px;
+    border:1px solid #444;
+    background:#222;
+    color:white;
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+    font-size:22px;
+}
+
+/* Categories */
+
+.categories{
+    display:flex;
+    gap:10px;
+    overflow:auto;
+    padding:10px 20px;
+    margin-top: -300px;
+    margin-left: 130px;
+}
+
+.categories button{
+    padding:8px 18px;
+    border:none;
+    border-radius:20px;
+    background:#2b2b2b;
+    color:white;
+    cursor:pointer;
+}
+
+.categories .active{
+    background:white;
+    color:black;
+}
+
+/* Video Grid */
+
+.videos{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    cursor:pointer;
+    margin-left: 150px;
+}
+.ramzan{
+    margin-left: 250px;
+}
+.sister{
+    margin-left: 350px;
+}
+.brother{
+    margin-top: 300px;
+    margin-left: -990px;
+}
+.department{
+    margin-top: 300px;
+    margin-left: -890px;
+}
+.office{
+    margin-left: 1110px;
+    margin-top: -278px;
+}
+.card img{
+    width:100%;
+    border-radius:12px;
+}
+
+.card h3{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.card p{
+    color:#aaa;
+    margin-top:5px;
+}
+
+.card span{
+    color:#777;
+    font-size:14px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header input{
+    width:55%;
+}
+
+.videos{
+    grid-template-columns:1fr;
+}
+
+}
+.total{
+    margin-left: 700px;
+    margin-top: -700px;
+}
+.total>input{
+    width: 800px;
+}
